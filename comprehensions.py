@@ -26,3 +26,9 @@ print([letra.upper() for letra in nome])
 
 amigos = ['maria', 'julia', 'pedro', 'guilherme', 'vanessa']
 print([len(nome) > 5 for nome in amigos])
+
+def caixa_alta(nome):
+    nome = nome.replace(nome[0], nome[0].upper())
+    return nome
+
+print([caixa_alta(amigo) for amigo in amigos])
